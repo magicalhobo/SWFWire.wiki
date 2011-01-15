@@ -1,1 +1,1 @@
-Welcome to the SWFWire wiki!
+Code samples can be found at [[http://swfwire.com/decompiler]]
