@@ -1,8 +1,6 @@
 # SWFWire Development Tools
 
-The latest stable versions can be installed from [[http://swfwire.com/]]
-
-If you're interested in using the libraries, check out the [[Sample Code]].
+If you're interested in using the libraries, check out the [[Sample Code]] and [[LiveDocs|http://magicalhobo.github.com/SWFWire/docs/SWFWireDecompiler/]].
 
 To learn how to use the debugger, try the [[SWFWire Debugger Overview]].
 
