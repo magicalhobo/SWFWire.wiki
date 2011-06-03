@@ -26,3 +26,10 @@ The console tab enables you to trace the flow of the code, as well as view debug
 
 ##Net tab
 The net tab tracks network activity in the SWF.  You should see output for any URLLoader, Loader, NetConnection, or Socket event.
+
+##Object List tab
+Lists all objects that have been created by the swf using the `new` keyword.
+
+* Click **Refresh** to update the list.
+* Click **Run Garbage Collector** to run the AVM garbage collector.  Click **refresh** after running the garbage collector to see which objects have been collected.
+* **Double click** an object to inspect it in the property inspector.
